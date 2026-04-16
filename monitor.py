@@ -5,8 +5,8 @@ import requests
 from datetime import datetime
 
 # ── Config ────────────────────────────────────────────────────────────────────
-JSEARCH_API_KEY        = os.environ.get("JSEARCH_API_KEY")
-LESLIE_DISCORD_WEBHOOK = os.environ.get("LESLIE_DISCORD_WEBHOOK")
+JSEARCH_API_KEY        = (os.environ.get("JSEARCH_API_KEY") or "").strip()
+LESLIE_DISCORD_WEBHOOK = (os.environ.get("LESLIE_DISCORD_WEBHOOK") or "").strip()
 DEDUP_FILE             = "seen_jobs.json"
 RUN_INTERVAL_HOURS     = 24
 
